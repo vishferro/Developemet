@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>
+            EduManage
+        </h1>
+        <p>Student Management System</p>
+  </header>
+    
+<div id="container">
+    
+        <div  class="display">
+            <p id="total-student"></p>
+            Total Student
+
+        </div>
+        <div  class="display">
+            <p id="passed-student"></p>
+            Passed Student
+        </div>
+        <div  class="display">
+            <p id="subjects"></p>
+            Subjects
+        </div>
+        <div  class="display">
+            <p id="Failed-student"></p>
+            Failed Student
+        </div>
+</div>
+
+     
+
+        <main>
+
+        <section>
+            <h3>Add New Student</h3>
+            <label for=" stu-name">Student Name:</label>
+            <input type="text" id="stu-name" required placeholder="vishal yadav">
+            <br><br>
+            <label for="rollNo">Roll Number:</label>
+            <input type="number" required id="rollNo" placeholder="198">
+            <br><br>
+            <label for="course">course </label>
+
+            <select name="courses" id="course">
+                <option value="cse" selected>B.Tech CSE</option>
+                <option value="it">B.Tech IT</option>
+                <option value="bca">BCA</option>
+                <option value="mca">MCA</option>
+
+
+            </select>
+
+            <div>
+                <p id="marks">Marks (out of 100)</p>
+
+                <label for="dbms">DBMS</label>
+                <input type="number" id="dbms" min="0" max="100">
+                <br><br>
+
+                <label for="DW&DM">DW&DM</label>
+                <input type="number" id="dbms" min="0" max="100">
+                <br><br>
+
+                <label for="WT">WT</label>
+                <input type="number" id="dbms" min="0" max="100">
+                <br><br>
+
+                <label for="DAA">DAA</label>
+                <input type="number" id="dbms" min="0" max="100">
+                <br><br>
+
+                <label for="COI">COI</label>
+                <input type="number" id="dbms" min="0" max="100">
+                <br><br>
+
+                                <label for="CG">Computer Graphics</label>
+                <input type="number"  id="dbms" min="0" max="100">
+                <br><br>
+            </div>
+
+
+        </section>
+
+        <div>
+            <p id="name"></p>
+
+        </div>
+
+    </main>
+    <footer>
+        EduManage Student Administration Portal
+    </footer>
+     <script>
+
+        // let name = document.querySelector('#total-student')
+
+        document.querySelector('#total-student').innerHTML = 150;
+        document.querySelector('#passed-student').innerHTML = 15000000000000000;
+
+    </script> 
+
+
+</body>
+
+</html>

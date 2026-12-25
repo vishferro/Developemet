@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            text-align: center;
+            border: 1px solid black;
+            background-color: antiquewhite;
+            width: 500px;
+            height: 300px;
+            padding: 0px;
+        }
+        #display{
+            display: block;
+            margin: auto;
+            border: none;
+            text-align: center;
+            box-sizing: border-box;
+            width: 100px;
+            height: 30px;
+            border-radius:15px ;
+            
+
+        }
+        #display-button{
+            margin: 20px;
+
+
+        }
+        .button{
+            margin: 10px;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+
+        }
+        #plus{
+            background-color: rgb(210, 245, 187);
+        }
+        #minus{
+            background-color: rgb(248, 213, 213);
+        }
+    </style>
+</head>
+<body>
+    <div  id="main">
+        <h1>Counter</h1>
+        <input type="text" id="display" randomly>
+        <div id="display-button">
+            <button class="button" id="plus" onclick="count ++ ;         document.querySelector('#display').value = count;
+">+ INCREMENT</button>
+            <button class="button" onclick="count = 0;         document.querySelector('#display').value = count;">RESET</button>
+            <button class="button"   
+            id="minus"         onclick="count-- ;  document.querySelector('#display').value = count;">-  DECREMENT</button>
+        </div>
+
+    </div>
+    <script>
+        let count = 0;
+        document.querySelector('#display').value = count;
+
+    </script>
+</body>
+</html>

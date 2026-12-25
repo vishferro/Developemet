@@ -1,0 +1,137 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+/* Dashboard Container */
+#container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Dashboard Boxes */
+.display {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    border-left: 5px solid #2563eb;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.display p {
+    font-size: 28px;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* Main Form */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+section h3 {
+    font-size: 23px;
+    color: #1e293b;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 12px;
+}
+
+label {
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #2563eb;
+}
+
+#marks {
+    font-size: 19px;
+    font-weight: bold;
+    margin: 25px 0 15px;
+    color: #1e293b;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    #container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .display {
+        padding: 18px 8px;
+        font-size: 13px;
+    }
+
+    .display p {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+

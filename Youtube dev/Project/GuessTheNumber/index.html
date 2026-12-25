@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+</head>
+
+<body>
+    <h1>Guess The Number</h1>
+    <h3>Between 0 and 100</h3>
+    <h3> you havee a maximum of 15 attempts</h3>
+    <input type="number" id="userGuess">
+    <button onclick="checkGuess()"> check</button>
+
+    <button onclick="reset()"> reset</button>
+    <h3 id="result"></h3>
+
+    <script>
+            let computerChoice = Math.floor(Math.random() * 100);
+            let attempt = 15;
+
+
+        function checkGuess() {
+            let userGuess = document.querySelector('#userGuess').value
+
+            // console.log( userGuess  + 'and' + computerChoice);
+
+            if (attempt < 0) {
+
+                alert(`your attempt is ${attempt} so you can refresh`);
+            }
+            else if (userGuess > computerChoice) {
+                attempt--;
+                // alert(` userchoice is ${userGuess}  and computerGuess is ${computerChoice}  remain attempt ${attempt}`)
+                var res = ` userchoice is ${userGuess}  and computerGuess is ${computerChoice}  remain attempt ${attempt} your choce is grater`
+            }
+            else if (userGuess < computerChoice) {
+
+                attempt--;
+                 var res = ` userchoice is ${userGuess}  and computerGuess is ${computerChoice}  remain attempt ${attempt} your choice is less than `
+
+
+            }
+            else if (userGuess == computerChoice) {
+                attempt--;
+               var res = ` userchoice is ${userGuess}  and computerGuess is ${computerChoice}  remain attempt ${attempt} your choice is equal `
+
+            }
+
+     
+
+
+
+
+        }
+
+               function reset(){
+                attempt = 15;
+             computerChoice = Math.floor(Math.random() * 100);
+              var res = 'now you can click';
+
+            }
+            document.querySelector('#result').innerHTML = 'result is' + `${res}`;
+
+
+
+    </script>
+</body>
+
+</html>

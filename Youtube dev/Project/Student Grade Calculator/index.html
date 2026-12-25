@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+</head>
+<body>
+    <label for=""> Student Name:</label>
+    <input type="text">
+    <br><br>
+    <label for="">Enter your Marks:</label>
+    <br><br>
+    English:
+    <input type="number" placeholder=" English" id="eng"  min="0" max="100"><br>
+     Hindi:<input type="number" id="hindi" placeholder=" Hindi"  min="0" max="100"><br>
+    Math:<input type="number" id="math" placeholder=" Math"  min="0" max="100"><br>
+    Science:<input type="number" id="sci" placeholder=" Science"  min="0" max="100"><br>
+    Computer: <input type="number" id="com" placeholder=" Computer" min="0" max="100"><br>
+
+    <button onclick="cal()">Calculate</button>
+    <p id="result"></p>
+
+    <script>
+ 
+ function cal(){
+      let m1 = Number(document.querySelector('#eng').value);
+   let m2 =Number(document.querySelector('#hindi').value);
+   let m3 =Number (document.querySelector('#math').value)
+  let  m4 =Number( document.querySelector('#sci').value)
+ let   m5 =Number( document.querySelector('#com').value)
+result = (m1+m2+m3+m4+m5);
+ }
+
+ document.querySelector('#result').innerHTML = result;
+
+    </script>
+</body>
+</html>
